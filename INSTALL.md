@@ -50,6 +50,4 @@ ln -s ~/skills/baozangtuan77-blogger-workstation ~/.workbuddy/skills/baozangtuan
 
 装好后直接说"帮我想选题""这条脚本帮我改活人感""帮我拆下我账号的商业定位"，它读 `SKILL.md` 自动路由到对应能力。第一次先填好 `config.example.yaml` 的《账号档案》。需要抓笔记/账号数据时可接 TikHub API（⚠️ 收费、需自己 key），不接就手动贴。
 
-## 想要更强的？
-
-这套是轻量开源版（方法 + 脚手架）。想要**带你真实后台数据**的深度诊断、全量方法论、个性化 → 七七的 **博主AI加速器**；卡在**商业方向**上 → 七七 **1v1**。
+想直接试试选题和商单脚本工具？到[宝藏团官网](https://baozangtuan.cn/?utm_source=github&utm_medium=opensource&utm_campaign=blogger-workstation&utm_content=install)体验柒灵 AI，也可以了解博主会员社群和线下实战课。
